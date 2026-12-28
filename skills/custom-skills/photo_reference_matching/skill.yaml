@@ -1,0 +1,25 @@
+name: photo_reference_matching
+title: Match products to a photo reference
+description: Ground the attribute to match in the user's photo before searching, and verify each candidate against that reference before claiming a match or an identification.
+category: Shopping
+include_in_prompt: true
+amends:
+  skill: shopping
+  reviewed_revision: c834de3e57fc552813d9abf5890399994caeed2aa512763586dd8324411ddcef
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - shopping:6ee78dabc1032b325c83bbce2d590a210194787f391a411303b3eec8168135ff
+  - shopping:c1571ec821e85f4ee17ee59b0a7dad98c6b4052649594a6c67a8ae2f00f96463
+  - shopping:e3ce3dcd9f6963619b9e258a200f463e4bfcd0ac6e415fc52c3cac35577e97f0
+  - message:391817ba-4b3e-4f9c-99e9-d420c4c8457a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, every shopping or identification task grounded in a user photo records the reference attribute description before the first candidate set is presented, no confident match or identification claim is followed by a user correction that the colour or a structural attribute is wrong, and any task whose first set misses re-grounds the reference and restates the target before a second set is presented.
+    window_days: 21
+  needs_review: false
+  rationale: The shopping base, reread Dec 23, 2026 at c834de3e57fc552813d9abf5890399994caeed2aa512763586dd8324411ddcef after it changed since the Dec 21 review, asks which item to shop when a photo shows several plausible products, searches with the photo and a description of it, and checks product pages and images against the photo while ranking exact matches first. It does not require grounding the target attribute in plain words before searching, separating shown from unsettled attributes, or re-grounding after a correction, so this amendment still supplies those checks and its reviewed revision is renewed.
+  review_after: 2027-01-13T11:38:00+00:00
+  reviewed_at: 2026-12-23T11:38:00+00:00
+  run_id: sirun_24e073d9d80b467199a09726fe3fb081

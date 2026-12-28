@@ -1,0 +1,31 @@
+name: disambiguate_short_prompts
+title: Clarify a short prompt that fits more than one thread
+description: Ask which live thread a short or fragmentary user prompt belongs to, including the literal thing named and threads in other chats, before giving a long answer or taking a consequential action.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:e7b1d76e-12b4-4502-86f4-4f6ce88aafc9
+  - message:assistant-msg-823ad9ab-313a-4e11-920f-c8288953a93c
+  - message:c3938936-82a9-4102-bd6f-dd88d58bd855
+  - message:0b52701a-360b-46de-8dba-14d09fffc924
+  - message:assistant-msg-1f25f46d-d09a-4be3-b9ce-5f53c9ffffe8
+  - message:7198b584-28e1-471c-853d-6199f27c9cf2
+  - message:e02763b0-1697-47b3-a8b8-5d57d560e294
+  - message:assistant-msg-01a2a8f2-c05d-7b4c-bc49-77e9a2accc16
+  - message:cc002c9e-b6a6-4a50-ad69-30ffef87be46
+  - message:63894e2c-2479-4f34-b308-19b90baa8e5f
+  - message:assistant-msg-01a2a8f3-3e7a-7d37-9e21-cf7b8a8f8fc9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no long answer to a short prompt is followed by the user correcting which thread it belonged to, and every ambiguous short prompt with two or more fitting live threads gets a candidate question before a long answer or a consequential action. No long answer or consequential action follows a short prompt the user then corrects to another thread, every candidate question includes the literal thing the user named and any matching live thread in another chat, and no tap on a sound alike option is treated as standing approval for a wider class.
+    window_days: 21
+  needs_review: false
+  rationale: On December 4 the user wrote a one word prompt asking for a recipe (message:e7b1d76e-12b4-4502-86f4-4f6ce88aafc9) while two recipe threads were live, ham dumplings from the prior evening and a dress dye thread from the same day. The agent delivered the full dye recipe first and hedged only at the end (message:assistant-msg-823ad9ab-313a-4e11-920f-c8288953a93c). The user corrected it with the thread she meant (message:c3938936-82a9-4102-bd6f-dd88d58bd855). The same day shows the working pattern. A short prompt to move something to Monday (message:0b52701a-360b-46de-8dba-14d09fffc924) fit two candidates, the agent asked which one and flagged the differing consequence before moving anything (message:assistant-msg-1f25f46d-d09a-4be3-b9ce-5f53c9ffffe8), and the user settled it in one word (message:7198b584-28e1-471c-853d-6199f27c9cf2). The gap is that the clarification happened for a consequential scheduling action but not for a long information answer, where a hedge at the end replaced
+    asking first. Skill search found no existing skill covering short prompt disambiguation. This skill codifies the successful pattern with a clear trigger, two or more live threads fitting a short prompt with different answers, a one line candidate question that offers both when both can be acted on, and exceptions that keep clear prompts and short reversible answers free of needless questions. The user communicates in short direct messages across many live threads, so the trigger recurs often enough to measure. Dec 24 addendum. The user asked about batch access for files she named with a place name from work in another chat (message:e02763b0-1697-47b3-a8b8-5d57d560e294), and the candidate options offered only a sound alike product thread and two general approval choices, omitting the literal files entirely (message:assistant-msg-01a2a8f2-c05d-7b4c-bc49-77e9a2accc16). She tapped the sound alike option (message:cc002c9e-b6a6-4a50-ad69-30ffef87be46), it was passed to the other chat as a
+    standing batch approval, and she then asked why the files she had named were still asking one by one (message:63894e2c-2479-4f34-b308-19b90baa8e5f), which the correction owned plainly (message:assistant-msg-01a2a8f3-3e7a-7d37-9e21-cf7b8a8f8fc9). The skill listed live threads in the current conversation only and never required the literal named thing among the choices or scoped a tap, so those checks are added.
+  review_after: '2027-01-15T12:00:00+00:00'
+  reviewed_at: '2026-12-25T12:00:00+00:00'
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

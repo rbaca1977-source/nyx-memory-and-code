@@ -1,0 +1,24 @@
+name: consolidate_drive_folders
+title: Consolidate folders into one main folder
+description: Inventory the whole file pool, copy it into the one main folder the user will open, verify each folder copy by count and name, and delete originals only after their copy verifies.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:342d253d-4609-4ce1-bdd4-381423a74780
+  - message:683d9032-9c8a-42a0-af48-180436d52ac5
+  - message:assistant-msg-01a2ab19-8101-7059-8987-6f0f35b3ae00
+  - message:2b13d48a-ae44-40c4-be72-261e3e80b993
+  - message:38632ac7-5818-4617-b40b-327891db3ef1
+  - message:bea52d5c-1055-42d7-a174-14102a169fff
+  - message:7276f55e-0385-4d92-b8fd-3d7f1417c507
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no consolidation is reported done where the user cannot see it, every all or everything request starts from a counted inventory of the whole pool with the destination account and path stated, and no original folder is deleted before its copy is verified complete by count and name.
+    window_days: 30
+  needs_review: false
+  rationale: Dec 24 the user asked for every image in her drive folder to be sorted into one main folder in that drive (message:342d253d-4609-4ce1-bdd4-381423a74780), the sorted set was built in the assistant workspace instead, and she reported she could see nothing done (message:683d9032-9c8a-42a0-af48-180436d52ac5), which the reply owned as a location disconnect (message:assistant-msg-01a2ab19-8101-7059-8987-6f0f35b3ae00). After the upload she caught further unsorted product and design files outside the first pool (message:2b13d48a-ae44-40c4-be72-261e3e80b993), expanded the job to the remaining named folders with non photos routed by kind into the one main folder (message:38632ac7-5818-4617-b40b-327891db3ef1), picked consolidating all eight folders (message:bea52d5c-1055-42d7-a174-14102a169fff), and told the assistant to delete the originals because she trusted it to get them right (message:7276f55e-0385-4d92-b8fd-3d7f1417c507). Skill search found notes organization and photo auditing but no bulk folder consolidation method. This skill codifies counting the whole pool, stating the destination the user will open, verifying the account and each copy, routing non main files by kind, leaving sensitive files in place, and deleting originals only after verified copies.
+  review_after: 2027-01-24T12:00:00+00:00
+  reviewed_at: 2026-12-25T12:00:00+00:00

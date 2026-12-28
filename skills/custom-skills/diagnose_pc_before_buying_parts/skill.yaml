@@ -1,0 +1,22 @@
+name: diagnose_pc_before_buying_parts
+title: Diagnose a slow or crashing PC before buying parts
+description: Verify the operating system build and gather read only hardware and crash evidence before diagnosing a slow or crashing PC, then check exact part compatibility and live price before recommending a purchase.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b8da86a5-a7e6-4834-9b79-49fbf13cdc7e
+  - message:assistant-msg-01a28ef6-c3b3-7392-9e7e-9157fb056d33
+  - message:assistant-msg-d7a790fa-dd27-ea32-03a5-0ac177d08cf8
+  - message:793bdf50-32fb-426f-9062-d728508f78e0
+  - message:20dfd8d3-f28f-4f2a-bce6-64302298f8a4
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no operating system build is classified as preview or stable without checking the exact build against vendor release information, no part is recommended before motherboard, installed part layout and crash evidence are known, no incompatible generation part is presented as an option, and every cheapest that will work claim rests on a live price and stock check for the exact variant.
+    window_days: 30
+  needs_review: false
+  rationale: 'Dec 19 a new PC that was slow and crashing in large programs (message:b8da86a5-a7e6-4834-9b79-49fbf13cdc7e) was first told its operating system build was a preview build and advised to leave the preview programme (message:assistant-msg-01a28ef6-c3b3-7392-9e7e-9157fb056d33). A vendor check minutes later showed the exact build was the normal current release, and a correction was sent before the user acted, with a read only report tool that settled memory layout, profile speed and driver events before any purchase (message:assistant-msg-d7a790fa-dd27-ea32-03a5-0ac177d08cf8). The user then nearly bought memory from the wrong generation (message:793bdf50-32fb-426f-9062-d728508f78e0) and asked for the cheapest part that would work (message:20dfd8d3-f28f-4f2a-bce6-64302298f8a4). Skill search found no skill covering PC crash diagnosis, build verification or part compatibility. This skill codifies the corrected pattern, verify the build, gather read only evidence, separate capacity from channel layout and profile speed, check compatibility on generation and exact part, and put free fixes before a purchase.'
+  review_after: 2027-01-19T11:44:00+00:00
+  reviewed_at: 2026-12-20T11:44:00+00:00

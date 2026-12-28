@@ -1,0 +1,25 @@
+name: sort_dashboard_photo_galleries
+title: Sort dashboard photo galleries
+description: Sort a large photo gallery in a web dashboard by drag and drop into the required order, probing how far a drag actually moves a photo, verifying the final order after a reload before calling it sorted, and reporting a recurring check from the latest verified state rather than a stale run log.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:87dfc803-9904-4194-ad86-0d60bc8e0815
+  - message:assistant-msg-e0c4bfb8-3cbb-41f9-92db-ff7164b0480f
+  - message:edb03065-4027-44fe-8948-fae825347bb4
+  - message:assistant-msg-de8e6807-5960-4a45-8297-490b3135afe2
+  - message:assistant-msg-f73a316b-76fd-ce8f-f9a7-2c787ae8062b
+  - message:cron-delivery:remark-dashboard-photo-sort-weekdays:f431abd5-eaf7-4195-9bc5-448d267b396b:side_chat:8a7d63f7-ce60-4aa2-8a9b-f65e47d56474
+  - message:assistant-msg-8dd974cc-fb86-2e0c-073e-b49e8a2a0461
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no dashboard gallery is called sorted without a reload check of the full order, no pass is promised to finish before a probe drag shows how far photos move in that session, and every partial sort reports the exact verified slot ranges, what remains, and a takeover or next run choice before more drags churn the gallery. No gallery is reported as not sorted on a recurring check from an unchanged photo count or a previous run log alone, a gallery not re-verified in the check is reported with its last verified state and when, and work done after the log snapshot is reconciled before classifying it.
+    window_days: 21
+  needs_review: false
+  rationale: 'Dec 12 dashboard check (message:87dfc803-9904-4194-ad86-0d60bc8e0815) sorted a 61 photo job clean but left a 100 photo job only partially sorted, with about a hundred single photo staged drags still needed. The acknowledgement promised to sort anything new (message:assistant-msg-e0c4bfb8-3cbb-41f9-92db-ff7164b0480f), and when the user chose a fresh pass (message:edb03065-4027-44fe-8948-fae825347bb4) the reply promised the roof block would move to the end and the verified final order would be reported (message:assistant-msg-de8e6807-5960-4a45-8297-490b3135afe2). That pass found drags moving only about one slot instead of the roughly nine slots earlier passes got, batched drags scrambled the internal order of a similar looking block, and the honest stop with a takeover choice came only after the churn (message:assistant-msg-f73a316b-76fd-ce8f-f9a7-2c787ae8062b). Skill search found no skill covering drag and drop gallery sorting. This skill adds the missing probe first step, a move estimate before promising to finish, one drag at a time with the processing overlay clear, and a reload verified slot map for every partial report. The drag distance observation is qualified as session dependent, not a fixed property of the site. Dec 23 addendum. A recurring morning check reported a gallery with an unchanged photo count as not sorted and left intact, based on the previous morning log and a slow drag limit, without re-verifying its order (message:cron-delivery:remark-dashboard-photo-sort-weekdays:f431abd5-eaf7-4195-9bc5-448d267b396b:side_chat:8a7d63f7-ce60-4aa2-8a9b-f65e47d56474). The delivery corrected it before it reached the user as fact, because a later authorised pass the day before had sorted that gallery and reload verified it, so the accurate state was verified earlier and not re-verified today (message:assistant-msg-8dd974cc-fb86-2e0c-073e-b49e8a2a0461). The skill required a reload before calling a gallery sorted and a saved verified slot map, but it never treated a run log as a snapshot that later work can supersede or separated not attempted today from known unsorted, so those reporting states are added.'
+  review_after: 2027-01-14T11:48:00+00:00
+  reviewed_at: 2026-12-24T11:48:00+00:00
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

@@ -1,0 +1,48 @@
+name: listing_numbers_from_merchant
+title: Use merchant numbers, match catalogs and finish store updates
+description: Ask the merchant for listing numbers nobody has set, match product catalogs across channels as the same product set with a live title by title audit and reconciled counts, finish a store website update field by field without calling it published or finished before availability, categories and dimension fields are verified, and audit a business contact email move across channels separating contact fields from logins before changing any of them.
+category: Business
+include_in_prompt: true
+amends:
+  skill: store_operations
+  reviewed_revision: 1acdaa119992c91e81c17e1eb179c93b42c8c5a4954b05496fb21cbc8f239835
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:45e3c886-3a59-4028-bcbd-7e80f579d7dd
+  - message:assistant-msg-01a27152-1787-73e2-8b35-953b2be5eeac
+  - message:assistant-msg-8fe663da-ff76-59e5-970f-c20c5531dd07
+  - message:7ba726ef-8b39-445c-8ffa-4613ad62607a
+  - message:efee5676-9b27-486b-af29-8a0ba29aaaf0
+  - message:assistant-msg-01a281d0-128d-72e7-a88d-fd636617ad35
+  - message:assistant-msg-fbdca5ed-5560-9d80-593c-f4f480f33f7a
+  - message:df1627af-709e-4509-91ea-41632052e336
+  - message:assistant-msg-70b1d6ec-dfbe-6f14-a0d1-932e6d86c618
+  - message:ad5101bf-919f-4d5a-9649-a1eb3e12949d
+  - message:assistant-msg-01a29f6e-23cf-7f58-9708-b627d1afc205
+  - message:assistant-msg-47701950-58f3-0c10-0bd1-d6d8da10ef17
+  - message:8b371a00-b073-49b3-9948-3e38b98b1655
+  - message:d6fed982-7caf-46d5-aeee-011b2de1df53
+  - message:6aafde0e-ae96-45f2-a0e1-e0212e2129f2
+  - message:assistant-msg-c770eecb-24f7-7663-a883-341d6cae99da
+  - message:assistant-msg-936660e3-f2b0-38a3-f410-e3f57ed8d8d0
+  - message:assistant-msg-8c3908ff-6cff-18db-7f19-00ab21aee68c
+  - message:967eaecd-66b4-4679-9e07-6b66739dd542
+  - message:608dc099-00db-4316-9574-7ada736574e1
+  - message:assistant-msg-01a2afe1-de84-7318-aeee-0fbeeb076207
+  - message:95d09aef-645c-43e6-9d64-4ecbeda72a88
+  - message:2261cbf0-6f61-40c7-906a-1bc72f964ee5
+  - message:assistant-msg-69dad46f-d3de-96ca-0794-0f7e3498cb41
+  - message:26f13e47-d2a2-4ab1-b574-3e8dd40bee2e
+  - message:assistant-msg-fb624f1d-c237-5200-985f-e3c81e671cf4
+  - message:assistant-msg-132a14b6-8e30-5c4c-9d19-3f26940a2142
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no listing is entered, published or started on a channel with a wholesale price, minimum, lead time, weight, box size or dimension the merchant has not set or approved, every copied number names the comparable the merchant directed, no catalog match is reported without naming whether it is a one-time snapshot or a standing sync, and no channels are called matched without a live per channel count of live listings and drafts plus a title by title gap list. No store website update is called finished before its product dimension fields, categories and other separate fields have been verified product by product, no site is called published or public from a subscription alone without reading its availability setting, no merchant deleted page is restored or private site flipped public without asking, and no platform control is offered as a choice before it is seen in the merchant account itself. No catalog match starts before the same product set scope and a per channel inventory of live, draft, inactive, hidden and missing titles are stated, and no channels with differing counts are called matched without a merchant approved exclusion for each difference. No contact email move starts before a read only audit sorts contact, form, reply, login and recovery addresses with image baked addresses flagged, no login or recovery address moves on a contact approval, no verification code is triggered to a mailbox nobody present can read or asked for before the dialog is confirmed waiting, and every changed field is reported live verified, session reported or not changed.
+    window_days: 30
+  needs_review: false
+  rationale: Dec 13 a wholesale price of half of retail was proceeded with as the standard although the merchant had never set wholesale numbers (message:assistant-msg-01a27152-1787-73e2-8b35-953b2be5eeac), while the working pattern the same day was refusing to guess weight and box size and getting both from the merchant in one line (message:7ba726ef-8b39-445c-8ffa-4613ad62607a). Dec 17 the merchant found the website and TikTok Shop did not match the marketplace catalog and asked why, having thought that was done (message:efee5676-9b27-486b-af29-8a0ba29aaaf0); the earlier match had been a one-time snapshot that drifted as products were added on one channel only, and the live audit then found counts far apart and earlier draft counts stale (message:assistant-msg-fbdca5ed-5560-9d80-593c-f4f480f33f7a). The base store_operations skill at revision 1acdaa119992c91e81c17e1eb179c93b42c8c5a4954b05496fb21cbc8f239835, read Dec 17, covers changing only what the merchant asked and verifying each change, but not sorting listing numbers by source, naming snapshot versus standing sync, or auditing catalogs title by title across channels, so this amendment adds those. Dec 22 addendum. The merchant asked for the store site to be finished with new photos and sizes from the other channel (message:df1627af-709e-4509-91ea-41632052e336), the work was reported done with sizes in descriptions (message:assistant-msg-70b1d6ec-dfbe-6f14-a0d1-932e6d86c618), and she then had to ask for categories and dimensions to be assigned because none of the products had those (message:ad5101bf-919f-4d5a-9649-a1eb3e12949d). A later status called the site published (message:assistant-msg-01a29f6e-23cf-7f58-9708-b627d1afc205) while a following report found it still private and said a deleted home page had been restored while a second deleted page was left in case that one was deliberate (message:assistant-msg-47701950-58f3-0c10-0bd1-d6d8da10ef17), and the merchant corrected that she did not want the home page and was waiting until the site was finished before going public (message:8b371a00-b073-49b3-9948-3e38b98b1655, message:d6fed982-7caf-46d5-aeee-011b2de1df53, message:6aafde0e-ae96-45f2-a0e1-e0212e2129f2). The same day a merchant centre hide was offered per product (message:assistant-msg-c770eecb-24f7-7663-a883-341d6cae99da), corrected because that control only applies after products land (message:assistant-msg-936660e3-f2b0-38a3-f410-e3f57ed8d8d0), and a blanket hide from the help pages then turned out not to exist in her account (message:assistant-msg-8c3908ff-6cff-18db-7f19-00ab21aee68c). The base and this amendment verified listing changes and catalog matches but never turned a finish the site request into a field checklist, separated subscribed from published from public, treated merchant deletions as deliberate, or verified a control in the account before offering it, so those checks are added. Dec 25 addendum. The merchant asked for three channels to be updated and matched to the master store, descriptions, sizes and fields included (message:967eaecd-66b4-4679-9e07-6b66739dd542). The work rewrote the listings that already existed on each channel, and she then caught the counts far apart and asked whether all the sites had been matched (message:608dc099-00db-4316-9574-7ada736574e1). The reply explained one channel as matched but incomplete, with products missing, inactive and still in draft (message:assistant-msg-01a2afe1-de84-7318-aeee-0fbeeb076207), and she settled the scope herself, the three should at least all match and that is what she had meant previously (message:95d09aef-645c-43e6-9d64-4ecbeda72a88). The amendment already required a live title by title audit and per channel counts, but it never fixed what match means by default, inventoried missing and inactive titles before the rewrite, or barred calling differing counts matched, so those checks are added. Dec 26 addendum. The merchant asked for three channels audited for the old email with what to change shown (message:2261cbf0-6f61-40c7-906a-1bc72f964ee5), and the read only audit separated safe contact and form fields from logins, flagged an address baked into a banner image and a personal address in the public business contact field, and named the channel with no separate contact address (message:assistant-msg-69dad46f-d3de-96ca-0794-0f7e3498cb41). She approved the safe changes plus the business contact move (message:26f13e47-d2a2-4ab1-b574-3e8dd40bee2e), a verification code was then asked for from the new mailbox (message:assistant-msg-fb624f1d-c237-5200-985f-e3c81e671cf4), and the closing report separated the live verified footer from session reported form and contact values and the channel not changed after its dialog blocked and the session timed out, owning the code as a false alarm (message:assistant-msg-132a14b6-8e30-5c4c-9d19-3f26940a2142). The amendment verified store fields and catalog counts but never sorted contact from login addresses, flagged image baked addresses, or gated a verification code on a readable mailbox and a still waiting dialog, so a contact email section is added.
+  review_after: '2027-01-26T12:00:00+00:00'
+  reviewed_at: '2026-12-27T12:00:00+00:00'
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

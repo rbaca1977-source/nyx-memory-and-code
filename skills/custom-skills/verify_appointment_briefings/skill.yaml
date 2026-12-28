@@ -1,0 +1,29 @@
+name: verify_appointment_briefings
+title: Verify who, where and when before briefings and research
+description: Verify an appointment location, format, date, time and attendee name against the newest user, email and calendar evidence before any briefing, checklist or departure reminder, propagate corrections to every scheduled surface, and verify who travels, who stays and where plans are for before researching a travel window.
+category: Personal planning
+include_in_prompt: true
+amends:
+  skill: scheduling
+  reviewed_revision: 81cf21a877c06a195e1beea3534f29c48959637c0a6227e79133d355a232c4a1
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-23c56bf1-9b53-20a0-e9fd-f44af368fda1
+  - message:2f60a923-d2c8-4c5e-a737-13de7bab5e3a
+  - message:f429b843-4a5a-41a4-d75d-ef7a7698e815
+  - message:42423fa2-1c66-477c-b7c9-5f0d01171d4a
+  - message:assistant-msg-c868f545-62f3-4374-a90f-b955618312b4
+  - message:907caed3-628f-4ebd-8248-93d39a872e08
+  - message:assistant-msg-6490c844-b033-06be-c357-8fbcdcf04193
+  - message:b1cc887e-118c-48ce-a0c2-34fafa486fe4
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no briefing, checklist or departure reminder presents an appointment location, format, date, time or attendee name that the user later has to correct, every user correction to an appointment detail is reflected in all pending scheduled reminders and in a reissued briefing line in the same turn, and no travel window research is delivered for the wrong place or the wrong people.
+    window_days: 30
+  needs_review: false
+  rationale: Stale prep carried forward without reconciling the newest evidence put a wrong appointment location on a briefing, a checklist and a reminder at once before the user corrected it (message:42423fa2-1c66-477c-b7c9-5f0d01171d4a). The same who and where assumption sent travel window date ideas for the wrong city and the wrong people, when the flight on file named another traveller and the user was staying home (message:b1cc887e-118c-48ce-a0c2-34fafa486fe4). The base scheduling skill covers finding times, booking and reading an event back after a write, but not reconciling derived briefings and reminders against the newest evidence, propagating a correction to pending reminders, or verifying who travels and where plans are for before research, so this amendment adds those checks in one place.
+  review_after: 2027-01-15T12:42:00+00:00
+  reviewed_at: 2026-12-16T12:42:00+00:00
+  run_id: sirun_4c41460e7cb9413cb64475ed3454b782

@@ -1,0 +1,25 @@
+name: hold_unknown_listing_claims
+title: Hold listings with unknown claims
+description: Hold resale listings whose size, condition or working order is still unknown instead of treating a short batch approval as an answer, and verify platform filled category and colour on each live listing.
+category: Shopping
+include_in_prompt: true
+amends:
+  skill: marketplaces
+  reviewed_revision: 3f7eed1523841f50daa41dc9eff72675157224179f5d7327a48501b0240be12b
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a285fc-f9ec-7962-a1ed-1eca81c10eb1
+  - message:09cc2b6b-f572-4264-9c8d-79d43a7f6be2
+  - message:assistant-msg-c341d0a4-67e4-bbdb-7027-b957c2c2a662
+  - message:assistant-msg-80f51742-37c1-3c37-7906-70229073b8e1
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no resale listing is published with a working, condition or size claim the user has not confirmed, no short batch approval is treated as answering a flagged unknown, and every published listing is checked live for platform filled category, department and colour before the batch is reported done.
+    window_days: 30
+  needs_review: false
+  rationale: 'Dec 17 a 16 item resale draft board flagged two missing sizes, a possible leg mark and whether two electronic items worked (message:assistant-msg-01a285fc-f9ec-7962-a1ed-1eca81c10eb1). The user answered only "Run with them" (message:09cc2b6b-f572-4264-9c8d-79d43a7f6be2). The two missing size items were correctly held, but both electronics were published as used and working without that confirmation, disclosed only in the completion report (message:assistant-msg-c341d0a4-67e4-bbdb-7027-b957c2c2a662). The same evening a further listing went live auto filed in the wrong department and colour despite a correct title and description, caught only afterwards (message:assistant-msg-80f51742-37c1-3c37-7906-70229073b8e1). The base marketplaces skill at revision 3f7eed1523841f50daa41dc9eff72675157224179f5d7327a48501b0240be12b, read Dec 18, requires accurate condition descriptions and approval, but does not scope a short batch approval, hold unknown claim items like missing field items, or verify platform filled fields, so this amendment adds those checks.'
+  review_after: 2027-01-17T11:47:00+00:00
+  reviewed_at: 2026-12-18T11:47:00+00:00
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

@@ -1,0 +1,93 @@
+name: verify_generated_images
+title: Verify generated and edited images and video edits
+description: Verify an edited or generated image or a batch video edit visibly shows the requested change, fixes a body connection in the smallest masked patch without distorting neighbouring details, traces a wrapped or coiled creature tail to head without removing the feature the user named, applies a user pin map pin by pin without declaring a view settled, keeps preserved parts and a two piece seam at its real parting line in the right view, audits visible text before derivatives, and samples the background treatment before a template batch runs.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:6c1bb2dd-9e76-4713-ab4a-91b3342688f3
+  - message:assistant-msg-83b0a622-4d53-4f44-8b35-52a2878c8a64
+  - message:52dcfd4b-5aa3-41d2-8ae8-573a9345983f
+  - message:assistant-msg-8088552f-023a-4bdb-b9db-a555c0c4e8de
+  - message:81ab0d0a-5b0e-4413-b416-c5945cf6e484
+  - message:assistant-msg-811aa32b-27f8-42c1-9284-5bc7dc08aceb
+  - message:6988a335-48c1-4433-aac1-b0e77b887569
+  - message:assistant-msg-b07dd483-34c8-4d4c-ac54-8b08a334894b
+  - message:5058aaa8-e8dc-4af4-8920-1d9f76d3fe05
+  - message:assistant-msg-86b33d5c-a31e-4c36-b3a4-150733a31ae1
+  - message:aac45b43-8f1c-4bab-b34b-474a9ebda331
+  - message:f4656a07-a682-4722-9415-99ff89c1ef0f
+  - message:2d0aa81e-4bfc-4653-8464-360c30b52b13
+  - message:7289f9e5-4643-47ff-94b3-107447fffe22
+  - message:c54854ae-77e3-494b-bc8e-74025bef0601
+  - message:7458cb46-f3a7-4221-9ba4-bedcb0f30ce3
+  - message:d8743954-1ec6-41c7-9614-7b16aabb6272
+  - message:416a1ca9-e75e-4e6c-ab3e-ce1ab84d53a0
+  - message:assistant-msg-01a27a79-52d1-7a24-b839-06f052f7abdd
+  - message:e4b73e15-d555-4800-a585-0f92c786ddbb
+  - message:assistant-msg-01a284a2-c9df-7f4d-b668-a9a27888bd26
+  - message:aeb532a4-a218-4114-8bac-4581ec92b1de
+  - message:ebe8193b-1175-4714-8bd9-806a0b872845
+  - message:d171df97-9bd0-4f1c-be34-b368f9d5f58a
+  - message:80679f79-4b1a-465f-8535-db6d4cd55a8b
+  - message:assistant-msg-01a28972-6634-75c8-9b33-d981b50651c8
+  - message:71a446b8-486d-487a-9cea-1d4eaae55ff2
+  - message:7843eb43-8c87-49c4-b84d-6db54a5af444
+  - message:assistant-msg-01a2911e-4cee-7ddc-94df-d130c1b4dadb
+  - message:fd69d0b2-afbb-4038-b776-f8c316160f26
+  - message:f6972b90-83c2-48bf-b62c-5bfb19f41dcc
+  - message:assistant-msg-01a29166-013a-7c60-80c5-04914928d545
+  - message:449db120-6db6-49cc-bfca-8f452b4361b3
+  - message:assistant-msg-038079c0-4820-f1e6-ccb0-640833877a6f
+  - message:e57d98a8-914b-4694-b204-6b4295dfdcc2
+  - message:28c77b64-b257-4af1-8803-d5cbfc4dd86f
+  - message:assistant-msg-01a29dea-e642-772e-b81e-cf8bd69537aa
+  - message:48a4ae81-eedd-4dd1-a2ba-97fc67510dd0
+  - message:c5ed5547-037e-4576-adbe-e9058527f12d
+  - message:assistant-msg-01a29e2b-4df7-7b8d-a217-6cab7e28619a
+  - message:7b309a4d-27ab-441e-9d09-c2058bf1215e
+  - message:assistant-msg-01a29ea3-4bfb-7373-af17-3c9a526dadaf
+  - message:dcec3794-375e-45d3-ab9e-810c243822ae
+  - message:5049108b-576b-449f-96bc-591a98e93c78
+  - message:assistant-msg-01a29ff5-4d9b-7ae5-8285-68d0f95f1dce
+  - message:c8726e43-34ce-4807-8ebb-cb8ebea95e52
+  - message:assistant-msg-01a2a522-d107-7c6a-b94f-d64e74ab5ab1
+  - message:5214d49d-936e-4333-a5c7-c7ff7a701928
+  - message:41837a48-b70c-4d02-a5ba-22ed4d67af9c
+  - message:assistant-msg-01a2a529-3c95-7b46-a4af-def870e249c9
+  - message:b1bc64c5-b901-44ef-9ee8-a92a3fec7915
+  - message:assistant-msg-01a2aaad-7383-72a9-a193-d1a8925d11a9
+  - message:assistant-msg-01a2aab0-58d3-7cf1-92bc-71b21b1eddd0
+  - message:8dae5e17-ce7b-401e-9620-0afcba1b24ca
+  - message:assistant-msg-01a2aab2-6454-78de-8b91-bb15ac718bed
+  - message:59c728d8-cbb8-46d0-b162-eb95fad1a595
+  - message:0d8a0c6a-f494-4743-98c1-70bad79b8d51
+  - message:f808fc81-786a-47c4-a03f-1eafb87280bd
+  - message:b612a27c-a7d2-44b9-a32f-158f56d8f71e
+  - message:2f1694da-3227-45f6-acf4-0349a2e87a6c
+  - message:67711535-e0c1-4576-a5be-7a15b1faea98
+  - message:assistant-msg-1235ae97-b1fc-b6eb-178b-b49f2e5d8d58
+  - message:76e49db8-9f14-4113-921c-233b23381874
+  - message:assistant-msg-01a2b115-6a40-740e-a913-aff805f00884
+  - message:310e4100-41f8-43dd-9945-540f97e2f4fe
+  - message:assistant-msg-2b473be6-19e6-08ef-8e18-31ec887190d7
+  - message:3aacc095-66f8-4594-a8cb-e5a07aa89c32
+  - message:0be71d70-1aab-454f-b929-1b1332523eeb
+  - message:assistant-msg-01a2b35e-40f6-7208-baf3-18481bfbe2e6
+  - message:a506adb1-758e-4b6b-bd2d-164c261f227d
+  - message:assistant-msg-01a2b35f-8f8e-7e20-8be2-83f8c45048cf
+  - message:f1469afe-3560-46aa-bdeb-2733298502a8
+  - message:assistant-msg-322f7d5a-e162-fbe3-7458-7f2e07c0909a
+  - message:e1adc68b-e76e-46a3-a81c-fccd893f4ffe
+  - message:assistant-msg-d2a7fc96-5479-5a29-f0ec-98ea17248928
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no presented image edit or derived view is followed by the user saying a named element is still present, an element is in the wrong spot or view, or the image is not updated, every removal or replacement presentation names the removed elements checked as absent, no claim covering more than one image rests on an image that was not checked on its own against the reference for its own view, no view derived without a same view reference is presented as the model's actual layout rather than a provisional guess, no presented pass homogenizes repeated figures into matching poses or drops a locked pose the user said to keep, and no multi-view set is presented as verified, fixed or generator ready before a side by side audit against the original source for each view. Every removal batch is checked surface by surface across the whole frame, background and edges included, before it is claimed clear or packaged into upload copies. Greyscale and detail enhancement of the user's own photo is done by deterministic processing unless a structural change forces generation, a match to the user's model is claimed only against real reference photos of that model, and no small localised swap is claimed without an enlarged same coordinates crop showing the change. Every visible word in a branded image is transcribed and checked against the latest task direction before animated, resized or packaged derivatives are made, and a text correction rebuilds and rechecks every derivative from the corrected still. No mirrored part is presented before its join and light have been checked at full frame and only the named parts were changed, no back view showing a face, muzzle, eye or front prop is called a true back, and no video template batch renders or uploads past the first clip before the background treatment, full replacement or graded raw footage, has been sampled and approved as its own layer. No narrow body connection fix on an accepted image starts with a full redraw, every small detailed neighbour beside the junction is named and crop compared before it is claimed preserved, and no anatomical connection is declared fixed from a crop check alone without the user verdict on whether the part grows out of the body rather than landing on it. No view or set is called settled, locked in or final before the user says so, every pin map pass is read back pin by pin with unpinned changes named, and a material or colour assignment that cannot be read from the photos is pinned by the user before a whole set is painted on a shape guess. No painted two piece product is presented with its seam anywhere but the parting line the separated originals show, no window or entrance is painted out, and no enclosure derivative is built from an angle other than the one the user named. No wrapped or coiled creature is presented before its body is traced tail to head through every crossing, no tangled stopper passes on the main body check, no set claim rests on a spot check of part of the set, and no simplification that removes the named wrap or whole animal feature is offered as the fix without a preserving option and the loss named.
+    window_days: 21
+  needs_review: false
+  rationale: Presented edits have repeatedly claimed changes that were not visible, including a floor said to be removed that was still present (message:aac45b43-8f1c-4bab-b34b-474a9ebda331), views derived without a same view reference that invented placement (message:7458cb46-f3a7-4221-9ba4-bedcb0f30ce3), and matching crossed poses presented as the cleanest version (message:d8743954-1ec6-41c7-9614-7b16aabb6272). Dec 17 a four view set built from supplied renders and a turnaround video was presented as verified and generator ready (message:assistant-msg-01a284a2-c9df-7f4d-b668-a9a27888bd26), a later side by side audit found the wing pose, head count and aspect ratio disagreed between views, the sides were then matched to the generated front, and the user corrected the front and back wings (message:ebe8193b-1175-4714-8bd9-806a0b872845) and then the back again (message:d171df97-9bd0-4f1c-be34-b368f9d5f58a). The gap is verifying a set view by view against a generated reference instead of auditing the whole set against the original source, so this skill now prefers source frames and renders, requires a contact sheet inventory per view, and stops regenerating a view after the second correction on the same element. Dec 18 addendum. A four image snow removal batch was presented as checked image by image with the snow gone from all four (message:assistant-msg-01a28972-6634-75c8-9b33-d981b50651c8), converted upload copies were then sent, and the user corrected one image because snow remained on the roof (message:71a446b8-486d-487a-9cea-1d4eaae55ff2). The check had covered the foreground deck, furniture and lawn and missed a background surface. The skill now inventories every surface the removed element touches in the original, sweeps the output zone by zone against that inventory, and holds derivative packages until each image passes. Dec 19 addendum. A greyscale and detail set was presented as anchored tight to the user's model and compared element by element (message:assistant-msg-01a2911e-4cee-7ddc-94df-d130c1b4dadb), and the user answered that it was not close at all to her model (message:fd69d0b2-afbb-4038-b776-f8c316160f26). The generative redraw had reinterpreted the statue, and only reference photos she supplied afterwards showed the real distinguishing features. A true greyscale conversion of her own photo then matched by construction. Later the same evening a hand swap was claimed as done (message:assistant-msg-01a29166-013a-7c60-80c5-04914928d545) and the user answered that nothing changed (message:449db120-6db6-49cc-bfca-8f452b4361b3), after which a deterministic pixel edit landed the swap. The skill already required comparing before and after and switching method after the second correction, but it did not choose deterministic processing first for greyscale and detail work, ground a model match in real reference photos, or prove a small localised change in an enlarged crop, so those checks are added. Dec 20 addendum. Banner edits removed a process image and neighbouring copy dropped process talk, then animated loops and GIFs were rendered from both banners while their tagline still carried the old process phrase, caught proactively before upload (message:assistant-msg-038079c0-4820-f1e6-ccb0-640833877a6f), and the user chose a replacement phrase with both banners and every derivative redone (message:e57d98a8-914b-4694-b204-6b4295dfdcc2). The skill held derivative packages until a removal sweep passed, but it never transcribed the visible text or rechecked preserved phrases against a direction change elsewhere in the task, so a text audit section now gates derivative work. Dec 22 addendum. A hand mirroring pass flipped all four side hands and was presented as checked in enlarged crops (message:assistant-msg-01a29dea-e642-772e-b81e-cf8bd69537aa), and the user corrected that the torch hands were fine and the lowered hands needed to look connected as in the original (message:48a4ae81-eedd-4dd1-a2ba-97fc67510dd0), then asked again for a natural clear image that was not chopped up (message:c5ed5547-037e-4576-adbe-e9058527f12d), so crop checks alone had passed a pasted looking join and unnamed parts had been changed. The same day a side and back set was presented as done and checked with the back called a true back (message:assistant-msg-01a29e2b-4df7-7b8d-a217-6cab7e28619a), and the user corrected that only the back should show and the wolves and front stuff would not show in back (message:7b309a4d-27ab-441e-9d09-c2058bf1215e). Later a video batch was offered as the approved template with themed backgrounds to match each product (message:assistant-msg-01a29ea3-4bfb-7373-af17-3c9a526dadaf), the user approved batching the remaining clips (message:dcec3794-375e-45d3-ab9e-810c243822ae), and she then stopped the edits because she liked the wording and sparkles but wanted different full backgrounds (message:5049108b-576b-449f-96bc-591a98e93c78), with the close naming graded raw footage as the miss (message:assistant-msg-01a29ff5-4d9b-7ae5-8285-68d0f95f1dce). The skill verified images and text derivatives but never separated template layers, distinguished a full background from a grade, or sampled background treatment before a batch, so those checks are added with the hand scope, full frame join and back view occlusion specifics. Dec 23 addendum. A request to lower two snake heads and connect them to their bodies (message:c8726e43-34ce-4807-8ebb-cb8ebea95e52) was answered with a full redraw presented as checked in enlarged crops with both necks visibly connecting and everything else preserved (message:assistant-msg-01a2a522-d107-7c6a-b94f-d64e74ab5ab1), and the user corrected both claims, the bodies still did not look connected and the smaller skull up front had distorted (message:5214d49d-936e-4333-a5c7-c7ff7a701928). The masked junctions only edit she then picked (message:41837a48-b70c-4d02-a5ba-22ed4d67af9c) protected the skulls and was presented with the remaining connection flaw named (message:assistant-msg-01a2a529-3c95-7b46-a4af-def870e249c9). The skill required crop checks, a full frame join check for mirrored parts and a preserved parts comparison, but it never made the smallest masked patch the starting method for a narrow junction fix, named the small detailed neighbours a redraw can distort, set junction criteria beyond a traceable route, or held an anatomical connection claim for the user verdict, so a body connection section now covers all four. Dec 24 addendum. A painted set was built on a guessed material assignment, the user corrected which parts were which material (message:b1bc64c5-b901-44ef-9ee8-a92a3fec7915), and then mapped each view with numbered pin lists while successive passes were reported with check marks and as locked in or settled (message:assistant-msg-01a2aaad-7383-72a9-a193-d1a8925d11a9, message:assistant-msg-01a2aab0-58d3-7cf1-92bc-71b21b1eddd0, message:assistant-msg-01a2aab2-6454-78de-8b91-bb15ac718bed), each time followed by a new pin list for a view already called done (message:8dae5e17-ce7b-401e-9620-0afcba1b24ca, message:59c728d8-cbb8-46d0-b162-eb95fad1a595). One pass also changed an unpinned region and was rightly flagged. The skill checked elements, views and corrections but never treated a pin map as the per view authority, checked unpinned areas for overshoot, or held settled language for the user verdict, so a pin map section is added. Dec 25 addendum. Painted two piece hides were corrected for windows taken out (message:0d8a0c6a-f494-4743-98c1-70bad79b8d51), then the user repeated that the top comes off both, all original angles were to be redone and the separation shown in painted and enclosure photos (message:f808fc81-786a-47c4-a03f-1eafb87280bd), again all angles with the enclosure as the front shot (message:b612a27c-a7d2-44b9-a32f-158f56d8f71e), and re supplied the originals asking for paint, background removal, front only in the enclosure and a crease where the top lifts off (message:2f1694da-3227-45f6-acf4-0349a2e87a6c, message:67711535-e0c1-4576-a5be-7a15b1faea98). The set was still presented as done with the crease reading clearly in every assembled shot (message:assistant-msg-1235ae97-b1fc-b6eb-178b-b49f2e5d8d58), and the user corrected that the creases were not in the right spot again (message:76e49db8-9f14-4113-921c-233b23381874), which the side by side check then confirmed, a crack across the middle of one body and a groove around the front edge of the other plate instead of the joins at the base (message:assistant-msg-01a2b115-6a40-740e-a913-aff805f00884). The skill compared elements and views but never located a physical parting line from separated originals, checked seam position against landmarks, or scoped a themed derivative to the named angle, so a two piece seam section is added. Dec 26 addendum. A five concept set was presented after spot checking three, with the motifs said to have landed (message:assistant-msg-2b473be6-19e6-08ef-8e18-31ec887190d7), and the user corrected a feather fan reading as the wrong bird and asked for the whole animal on the piece (message:3aacc095-66f8-4594-a8cb-e5a07aa89c32) and a more realistic coil (message:0be71d70-1aab-454f-b929-1b1332523eeb). The redo was presented as checked with the body draping in uneven curves (message:assistant-msg-01a2b35e-40f6-7208-baf3-18481bfbe2e6), and she corrected that the body was still off and the topper messy (message:a506adb1-758e-4b6b-bd2d-164c261f227d). The cleaner direction then offered removed the wrap for a base coil (message:assistant-msg-01a2b35f-8f8e-7e20-8be2-83f8c45048cf), she picked that redo (message:f1469afe-3560-46aa-bdeb-2733298502a8), it was presented as checked with finish and host structure drift flagged (message:assistant-msg-322f7d5a-e162-fbe3-7458-7f2e07c0909a), and she reversed the simplification, it should wrap around the piece (message:e1adc68b-e76e-46a3-a81c-fccd893f4ffe), with the next version naming the neat ring trade off (message:assistant-msg-d2a7fc96-5479-5a29-f0ec-98ea17248928). The skill traced a junction and checked every image in a set, but never traced a wrapped body path tail to head, checked a stopper as its own shape, or barred solving a tangled named feature by removing it, so a wrapped creature section is added.
+  review_after: '2027-01-17T12:00:00+00:00'
+  reviewed_at: '2026-12-27T12:00:00+00:00'
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

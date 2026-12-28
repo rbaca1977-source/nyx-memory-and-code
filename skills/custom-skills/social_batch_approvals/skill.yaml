@@ -1,0 +1,37 @@
+name: social_batch_approvals
+title: Run a batch of social posts, audit scheduler queues and diagnose failed posts
+description: Continue a batch of social posts after a decline by skipping that item, keep per item state including unknown results, probe per post approval cards before a large batch, never retry an unknown item before checking the scheduled list, audit a third party scheduler or autopilot queue in every workspace before its slots go out, and diagnose a failed post against platform media rules before retrying it.
+category: Business
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-1822e04d-9d38-4ace-b256-8de21bf74d1e
+  - message:70f398c2-fd38-4b52-9629-b1f1e5a413bd
+  - message:assistant-msg-c63ea520-d9ff-4dd6-bdbb-75526da40deb
+  - message:37d0ede4-be24-449a-bdf7-9662ce65062b
+  - message:4dd069d5-cbf8-4463-8791-8c80667231f0
+  - message:29e05967-218c-4121-b343-f3396148a539
+  - message:assistant-msg-1c382251-72f0-5679-b97a-51fd81e6acbc
+  - message:assistant-msg-8bc8f2b9-36bd-9355-66a1-b46c107d1fe7
+  - message:9d27af3e-d90c-4101-9946-86520c701d1a
+  - message:assistant-msg-1dc84b37-aebc-ff22-ca0d-b9c8c5947a0a
+  - message:6fb3af37-63e3-4eb9-9778-647cfb4443a9
+  - message:a38a5517-801d-4d0d-9090-5201005c577b
+  - message:assistant-msg-4ce20471-d486-b44a-bdae-8edc8fe7a7a3
+  - message:8e3ffef3-8693-4364-9a9a-3bcb02909cab
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no batch publishing session presents a declined post for approval a second time, no batch stops at a decline while pending items remain unoffered, every batch report lists scheduled, skipped, unknown and untouched items separately, no unknown item is retried before the scheduled list is checked, and no large batch that needs a card per post starts without the user present to tap them. Every third party scheduler workspace queue is read post by post against the approved image and caption before its slots, and no cancel and reschedule runs on image swap approval alone. No failed post is retried or recreated in the same format before its exact error is checked against platform media type, visibility and caption length rules, and no scheduler made derivative is swapped in or published without a preview check that it contains only the approved real media.
+    window_days: 30
+  needs_review: false
+  rationale: Two failure modes drive this amendment. A declined post was treated as a batch stop and then presented again, against the user rule to move to the others instead (message:37d0ede4-be24-449a-bdf7-9662ce65062b). Later, a 26 post Facebook batch and an 11 post Instagram retry started without learning every Facebook post raises its own approval card (message:29e05967-218c-4121-b343-f3396148a539); an interruption left the Instagram outcome unknown because results were written only at the end (message:assistant-msg-1c382251-72f0-5679-b97a-51fd81e6acbc), and the Facebook round ended 4 confirmed, 3 unknown and 19 untouched after continuing past timed out items (message:assistant-msg-8bc8f2b9-36bd-9355-66a1-b46c107d1fe7). The base social_publishing skill covers exact post approval and verifying publication but not per item batch state, declines, per post cards or unknown results, so this amendment adds those. Dec 18 addendum. A third party autopilot scheduler held a next day post with
+    a generated image against the user real photo standard, its caption had been rewritten by the tool since the previous check without approval, and the scheduled post offered no image edit, only delete, cancel schedule or change time, so the approved image swap could not run until the user separately approved cancel and reschedule and picked which caption version to keep (message:assistant-msg-1dc84b37-aebc-ff22-ca0d-b9c8c5947a0a, message:6fb3af37-63e3-4eb9-9778-647cfb4443a9). The base requires fresh approval for a changed caption and keeping a scheduled post identity and time when editing, but does not cover auditing every workspace queue for posts the tool scheduled or changed itself, or scoping cancel and reschedule as its own approval, so this amendment now adds that audit and approval boundary. Dec 19 addendum. A failed post was retried twice and then recreated from the same real photo, and both attempts returned to failed because the platform rejects that media type at public visibility
+    through the scheduler, with a caption length limit flagged as well. The scheduler then offered a video made from the photo, whose preview was a generated marketing clip with added scenes and text rather than the real photo, and it was correctly not posted under the user's stop condition (message:assistant-msg-4ce20471-d486-b44a-bdae-8edc8fe7a7a3), after which the user left the post parked (message:8e3ffef3-8693-4364-9a9a-3bcb02909cab). The amendment already covered queue audits and unknown results but not diagnosing a failed post against platform rules before retrying, or previewing a scheduler made derivative before swapping it in, so those checks are added.
+  review_after: '2027-01-19T11:44:00+00:00'
+  reviewed_at: '2026-12-20T11:44:00+00:00'
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

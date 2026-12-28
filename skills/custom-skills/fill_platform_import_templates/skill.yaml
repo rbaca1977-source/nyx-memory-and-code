@@ -1,0 +1,26 @@
+name: fill_platform_import_templates
+title: Fill a platform import template
+description: Fill a platform import template such as a product CSV from the platform contract and the exact destination values, preserve its format, and diagnose a rejection from the error and field documentation instead of guessing.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c272a6b5-4034-4fde-8503-ad8ccd74f72f
+  - message:assistant-msg-01a29a78-b54b-773c-aa66-d7e538f71668
+  - message:b2f915cd-e7e3-4c42-96a5-45e0b96fbc06
+  - message:assistant-msg-01a29aec-a502-72af-a06d-5a0b5eaa1ea7
+  - message:assistant-msg-01a29af3-38a0-74e7-b1e8-068da5a538b2
+  - message:08f61455-f503-4fe0-8f85-17f105a1508d
+  - message:c32c2672-ba01-4c94-b781-4775ff609dea
+  - message:b0a4f27e-041d-40f2-9563-5554da1061d1
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no platform import file is called complete or imported before the receiving platform accepts it, every filled template starts from the platform template and field documentation with destination values the user supplied rather than guessed, and no rejection is answered with a confident culprit or a rebuilt version before the exact error and the named column documentation have been read.
+    window_days: 30
+  needs_review: false
+  rationale: Dec 21 the user supplied a store platform product import template to fill from her other stores (message:c272a6b5-4034-4fde-8503-ad8ccd74f72f), and the filled file was later described to her as the product import being complete before she had uploaded it (message:assistant-msg-01a29a78-b54b-773c-aa66-d7e538f71668). Her upload then rejected every row for invalid URLs (message:b2f915cd-e7e3-4c42-96a5-45e0b96fbc06). Two confident diagnoses followed and both were wrong, first that the destination column should be blank because the template sample rows left it blank (message:assistant-msg-01a29aec-a502-72af-a06d-5a0b5eaa1ea7), then that line endings had put a stray character in the image URL column (message:assistant-msg-01a29af3-38a0-74e7-b1e8-068da5a538b2). The user then supplied the field documentation showing the destination column is required and must match her store page slug (message:08f61455-f503-4fe0-8f85-17f105a1508d) and the slug itself (message:c32c2672-ba01-4c94-b781-4775ff609dea),
+    and that version landed on the sixth try (message:b0a4f27e-041d-40f2-9563-5554da1061d1). Skill search found no import template skill, and listing_numbers_from_merchant covers merchant numbers and catalog matching rather than template contracts or rejection diagnosis. This skill codifies getting the template, field documentation and exact destination values first, preserving template format, naming a filled file as ready to try rather than complete, and labelling a rejection diagnosis a guess until documentation or acceptance proves it.
+  review_after: '2027-01-21T11:49:00+00:00'
+  reviewed_at: '2026-12-22T11:49:00+00:00'

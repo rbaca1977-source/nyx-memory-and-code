@@ -1,0 +1,24 @@
+name: copy_clean_email_drafts
+title: Keep email drafts copy clean
+description: Present one assembled, copy-clean email draft with internal notes outside the body, reissue it whole after any correction, and verify every link and attachment matches the latest approved version before sending.
+category: Communication
+include_in_prompt: true
+amends:
+  skill: email_management
+  reviewed_revision: aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a276d0-708c-77d6-8549-9edf93d5871f
+  - message:04d53ec4-5ce7-4ee1-a5cf-af09ab7bcbdc
+  - message:5f70cfcd-5253-48ba-b7de-a1db5e594a44
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no sent email contains an internal note, placeholder or doubled signature from a draft, no email carries a link or attachment version the user had superseded or put on hold, and every corrected draft is reissued whole with its real links before approval or sending.
+    window_days: 21
+  needs_review: false
+  rationale: 'Dec 14 a client apology draft was shown with bracketed link placeholders inside the body and an internal line after the closing delimiter asking the user for the two video links (message:assistant-msg-01a276d0-708c-77d6-8549-9edf93d5871f). The user then corrected the framing (message:04d53ec4-5ce7-4ee1-a5cf-af09ab7bcbdc) and only the corrected opening was shown, with the rest said to stay as it was, so no single assembled final draft ever existed. After a check found one linked video flawed, the user chose to hold both videos for a replacement edit (message:5f70cfcd-5253-48ba-b7de-a1db5e594a44), yet an email went out that evening carrying the superseded links, claiming the names had been double-checked, with the internal line and a second signature inside the body. Who sent it is not established in the conversation, so the fix targets the draft habit either way. The base email_management skill, reread Dec 21, 2026 at revision aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7, covers mailbox choice, thread reading, saving a real draft and connector approval with the exact message shown first for Gmail and Outlook, but it does not require a copy-clean body, a whole reissue after corrections, or checking each link against the latest decision and the checked file version. This amendment adds those three checks.'
+  review_after: 2027-01-11T11:45:00+00:00
+  reviewed_at: 2026-12-21T11:45:00+00:00
+  run_id: sirun_568040158f2d42a6ae22d3688f91598c

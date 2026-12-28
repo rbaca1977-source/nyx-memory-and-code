@@ -1,0 +1,6 @@
+# Antonio DiPietrantonio — brand rollout detail
+
+Moved off the person page December 13, 2026 so the page stays current and readable.
+
+- On December 2, 2026 Rachel directed the A & R 3D Customs branding around both tastes — her purple-and-black witchy side and Tony's orange-and-black reaper/demon side, with the machinist gear as the C — through several banner and logo passes she corrected or rejected, then at 18:31 delivered the final brand set: logo (silver gear-C with ball bearings, "A&R 3D CUSTOMS", skull-and-crossed-key/scythe emblem, raven on the S, on black), vertical banner, and her own true wide banner composed for width, not a stretched vertical.
+- The final brand set rolled out live December 2, 2026: Etsy (banner 3360×840, full artwork centered, nothing cropped; gear-C shop icon; announcement "Hand-painted gothic & dark-fantasy decor, printed and finished by hand in Arizona…"), Faire (cover 4400×1000, gear-C profile photo, 993-character brand story, Instagram @ar3dcustoms saved, stopped at "Set your order preferences"), and ar3dcustoms.com (hero filling frame, header logo, favicon, ember-orange headings, lavender-purple smaller text; GoDaddy limits remain: footer address/phone share footer orange, contact-form system text white/grey, nav links white).

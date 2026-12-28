@@ -1,0 +1,33 @@
+name: clean_product_photos
+title: Check product photos against the approved look
+description: Audit the approved source pool photo by photo for glare, shine, focus and product form before any batch edit, and check every product photo against the approved reference photos before it is used in a listing, ad, social post or themed set.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f893d582-b30a-42ee-af5c-da5e964465bb
+  - message:071a005a-9dd3-4d1a-889a-28b7397c9730
+  - message:1ae7d873-ee0d-4cfa-9c77-0a114aff4e81
+  - message:f279b768-25d6-4ffc-ba6d-9c9647517feb
+  - message:52697082-7fbb-425f-a2eb-3d239a39f819
+  - message:5bb71775-0e77-4f9c-9955-0606bb91a01b
+  - message:1398efe9-a999-441b-a67f-7a68110addd7
+  - message:fae0ca23-e22e-461d-bd23-b2a5418bb506
+  - message:c97cfcde-4551-4dec-9251-4fae5e7061b8
+  - message:assistant-msg-c2dd2996-decf-adaa-67a9-f169f3d28ac9
+  - message:2e691fd7-6fce-43d6-985c-375a1178e237
+  - message:assistant-msg-de6f5ceb-3b5d-6436-5622-d596d9e86f5f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no batch of edited or themed product photos is built before its source pool is confirmed as the approved set and audited photo by photo, no output is built from a glare washed or out of focus source, no sample approval is treated as clearing the rest of the pool, and no batch is called finished or checked before its outputs are compared against the cleared source list.
+    window_days: 21
+  needs_review: false
+  rationale: 'On Dec 6 Rachel stated the rule twice: ''Ensure photos don''t have the glare'' (message:f893d582-b30a-42ee-af5c-da5e964465bb), scoped to ''Any products'' (message:071a005a-9dd3-4d1a-889a-28b7397c9730), and ''Ads should be using the good edited photos that done have the reflection light shine'' (message:f279b768-25d6-4ffc-ba6d-9c9647517feb), with ''Remove duplicates ensure the good clean photos are all used no glares, poor imaging etc products should looks clean and detailed'' (message:1ae7d873-ee0d-4cfa-9c77-0a114aff4e81). The assistant then had to audit scheduled creatives and listings for shine in the source photos. Skill search found no skill covering a pre-publication glare and shine check of real product photos: verify_generated_images covers verifying generated and edited images, smb_product_shots covers touch-ups and captions, and social_publishing covers approval and verifying publication. This new skill adds the missing per-photo check, the good-edited-version confirmation,
+    and the hold-and-replace step before a scheduled slot, applied to listings, ads, social posts and website photos. Dec 13 addendum. A full ad sequence posted and scheduled with creatives the user then called terrible and washed out and not representative of the work (message:52697082-7fbb-425f-a2eb-3d239a39f819), and when shown the set she answered that they all look that way and supplied reference photos showing the standard they should match (message:5bb71775-0e77-4f9c-9955-0606bb91a01b). I checked the posted creative against a supplied reference directly and confirm the gap, a harsh over processed cutout against rich warm saturated colour, sharp detail, a warm tan backdrop and a glossy mirror base. The skill was already in prompt, so the gap is its check itself, which centred on glare and shine in a single photo and never compared a candidate or the final processed creative against an approved reference look or audited the whole batch before scheduling. The new section grounds the
+    standard in the user reference photos, fails washed out or over processed creatives even without glare, rebuilds with crop and resize only and colours untouched, reports pass and fail counts with products missing a good photo, and asks the user to name ambiguous similar products instead of guessing. Dec 21 addendum. A webpage photo folder was handed over as the edited set and the user answered that those were not the good photos (message:1398efe9-a999-441b-a67f-7a68110addd7), she then set the standing source rule to always pull from her named photo pool and cull it herself (message:fae0ca23-e22e-461d-bd23-b2a5418bb506), and a themed sample needed her correction that the entire assembled holder belongs in frame rather than a part of it (message:c97cfcde-4551-4dec-9251-4fae5e7061b8). The full themed batch was still built from the bad source files and presented as finished and checked (message:assistant-msg-c2dd2996-decf-adaa-67a9-f169f3d28ac9), and she ordered the whole set deleted because
+    the products were the glare and out of focus files, pointing again at her named pool (message:2e691fd7-6fce-43d6-985c-375a1178e237). The corrected pattern that followed audited every photo in that pool before any redo and cleared most with named holds for a duplicate, a collage, a misnamed file and secondary parts views (message:assistant-msg-de6f5ceb-3b5d-6436-5622-d596d9e86f5f). The skill already checked each photo before use and audited a batch before scheduling, but it never confirmed which set was the approved source pool, audited sources before a batch edit, or separated sample approval from pool clearance, so a source pool section now gates batch work.'
+  review_after: '2027-01-12T11:49:00+00:00'
+  reviewed_at: '2026-12-22T11:49:00+00:00'
+  run_id: sirun_2d7abbec49704343a23d28b48df93615

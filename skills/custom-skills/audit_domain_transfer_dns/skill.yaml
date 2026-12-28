@@ -1,0 +1,26 @@
+name: audit_domain_transfer_dns
+title: Audit a domain transfer and its DNS
+description: Confirm whether a domain is being connected or transferred, compare the new provider staged DNS records against the live public DNS including mail authentication names, report missing records copy ready before the transfer completes, and verify the public address serves the built site rather than a placeholder before calling it live.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-a05fc8a8-9d67-4d0e-9378-dedd3937dde7
+  - message:a713670f-0b4d-40df-9e51-0df74ad79d7d
+  - message:assistant-msg-01a29593-87b4-71a1-b5d5-d03915a36460
+  - message:assistant-msg-5c57d3d9-2b03-53bc-58e8-de9fa71ac40a
+  - message:dff561ee-16a8-468d-9eed-a3878042cee6
+  - message:8118d7a4-783e-4144-b0e6-eed2dabf532a
+  - message:assistant-msg-01a2b0f9-5756-7e63-9bb0-a61e71b0b715
+  - message:925c119e-4918-490e-b7fb-a2d91cf856ba
+  - message:assistant-msg-01a2b105-a35e-755c-8fb3-217efae1ead6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, no domain move is reported as complete or a clean sweep from the destination staged record list alone, every transfer check compares that list against live public DNS with nameservers identified and mail authentication and referenced names probed, and every missing record is reported copy ready with what breaks without it before the transfer completes. No site is called published, up or live from its title, status, plan or provider settings alone, every such claim rests on the full body of the public address showing the built content, and every placeholder still answering is reported by which landing state blocks it.
+    window_days: 30
+  needs_review: false
+  rationale: Dec 20 a move plan that said connect the domain last and keep it registered with the old provider was overtaken by a full transfer already begun, caught proactively with a decline window days away (message:assistant-msg-a05fc8a8-9d67-4d0e-9378-dedd3937dde7), and the user confirmed the transfer was intentional and asked for the checks (message:a713670f-0b4d-40df-9e51-0df74ad79d7d). She then sent the new provider staged DNS list screenshot by screenshot, and it was reported as a clean sweep with every record that matters carried over, with the old provider list still to fetch (message:assistant-msg-01a29593-87b4-71a1-b5d5-d03915a36460). A live public DNS comparison minutes later found two live mail records missing from the staged list, a DKIM key and the SPF target subdomain the copied root SPF points at, and settled that no DMARC record existed live (message:assistant-msg-5c57d3d9-2b03-53bc-58e8-de9fa71ac40a). Skill search found no domain, DNS or website migration skill. This skill codifies the corrected pattern, confirm connect versus transfer and its deadline, treat staged screenshots as the destination side only, query live DNS with nameservers identified before asking for old provider screenshots, follow record references and probe mail authentication names public DNS cannot enumerate, and report gaps copy ready. Dec 25 addendum. The user reported a transfer email and asked how to get the site published and up (message:dff561ee-16a8-468d-9eed-a3878042cee6), then corrected that her site said coming soon, not the site that was built (message:8118d7a4-783e-4144-b0e6-eed2dabf532a). The reply owned the miss plainly, the check had read only the page title and the coming soon page carried her name too, while the full page was nothing but the placeholder (message:assistant-msg-01a2b0f9-5756-7e63-9bb0-a61e71b0b715). She still had to ask whether the new provider had her site and when it would be active rather than a park page (message:925c119e-4918-490e-b7fb-a2d91cf856ba), and the answer separated the domain, the directions and the certificate from what a visitor actually got (message:assistant-msg-01a2b105-a35e-755c-8fb3-217efae1ead6). This skill audited records and nameservers but never required reading the live page body or separating transferred, connected, primary, DNS, certificate, public and actually serving the built site, so a live site section is added.
+  review_after: '2027-01-25T12:00:00+00:00'
+  reviewed_at: '2026-12-26T12:00:00+00:00'
